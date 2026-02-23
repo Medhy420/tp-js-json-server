@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mon TP Wizards</title>
+    <style>
+        body { font-family: Arial; margin: 20px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { border: 1px solid #333; padding: 10px; text-align: left; }
+        #formulaire { display: none; background: #eee; padding: 15px; border-radius: 5px; }
+        .btn-suppr { color: white; background: red; cursor: pointer; border: none; padding: 5px; }
+        .btn-modif { color: white; background: blue; cursor: pointer; border: none; padding: 5px; margin-right: 5px; }
+    </style>
+</head>
+<body>
+
+    <h1>Gestion des Utilisateurs</h1>
+    
+    <button id="btnAjouter">Ajouter un utilisateur</button>
+
+    <div id="formulaire">
+        <h3 id="titreForm">Nouvel Utilisateur</h3>
+        <input type="hidden" id="userId">
+        
+        <input type="text" id="prenom" placeholder="Prénom"><br><br>
+        <input type="text" id="nom" placeholder="Nom"><br><br>
+        <input type="email" id="email" placeholder="Email"><br><br>
+        <input type="text" id="tel" placeholder="Téléphone"><br><br>
+        <input type="password" id="pass" placeholder="Password"><br><br>
+        
+        <button id="btnEnregistrer">Enregistrer</button>
+        <button onclick="document.getElementById('formulaire').style.display='none'">Annuler</button>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Prénom</th>
+                <th>Nom</th>
+                <th>Email</th>
+                <th>Téléphone</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="corpsTableau"></tbody>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>

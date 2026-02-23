@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "prenom": "Medhy",
+      "nom": "Touré",
+      "email": "ali08764395@gmail.com",
+      "telephone": "6663636",
+      "password": "********"
+    }
+  ]
+}
